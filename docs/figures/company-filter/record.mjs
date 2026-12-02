@@ -24,7 +24,7 @@ const SCRIPT = [
   [14, 2, "Add UK on the same bridge. More tokens get through: US or UK."],
   [23, 3, "Set company size. A second gate: tokens must pass country and size."],
   [33, 4, "Set revenue. A third gate narrows it again."],
-  [43, 5, "Pick a Google category. The shutter covers NAICS: only one category filter per request."],
+  [43, 5, "Pick two Google categories. The shutter covers NAICS: only one category filter per request."],
 ];
 const END = 56;
 
@@ -46,6 +46,8 @@ await page.addStyleTag({
   content: `
     .iso-page{margin:24px auto}
     .iso-legend{display:none}
+    .iso-stage:focus,.iso-stage:focus-visible{outline:none}
+    [data-corner="hint"]{visibility:hidden}
     .cf-step{margin:14px 4px 0;min-height:3.2em;font:15px/1.5 ui-sans-serif,system-ui,sans-serif;color:var(--anatomy-text)}
     .cf-step b{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:500;opacity:.6;margin-right:.6em}
   `,
