@@ -46,7 +46,7 @@ await page.addStyleTag({
   content: `
     .iso-page{margin:24px auto}
     .iso-legend{display:none}
-    .iso-stage:focus,.iso-stage:focus-visible{outline:none}
+    .iso-stage:focus,.iso-stage:focus-visible{outline:none !important}
     [data-corner="hint"]{visibility:hidden}
     .cf-step{margin:14px 4px 0;min-height:3.2em;font:15px/1.5 ui-sans-serif,system-ui,sans-serif;color:var(--anatomy-text)}
     .cf-step b{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:500;opacity:.6;margin-right:.6em}
